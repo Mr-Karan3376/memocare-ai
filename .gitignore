@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+artifacts/memocare.db
+.vscode/
+.DS_Store
+*.zip
